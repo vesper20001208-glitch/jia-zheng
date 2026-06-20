@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>洁家 — 专业家政服务</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>✨</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="#" class="logo">
+      <span class="logo-icon">✨</span>
+      <span class="logo-text">洁家</span>
+    </a>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero" class="active">首页</a></li>
+      <li><a href="#services">服务</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#process">流程</a></li>
+      <li><a href="#testimonials">评价</a></li>
+      <li><a href="#contact" class="nav-cta">立即预约</a></li>
+    </ul>
+  </div>
+</nav>
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-image" style="position:absolute;inset:0;background:url('images/hero-bg.jpg') center/cover no-repeat;filter:brightness(.3);z-index:0"></div>
+    <div class="hero-overlay"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,148,136,.7),rgba(15,118,110,.8));z-index:1"></div>
+  </div>
+  <div class="container hero-content">
+    <span class="hero-badge">深圳 · 专业家政服务</span>
+    <h1>把时间留给生活<br><span class="text-highlight">把干净交给我们</span></h1>
+    <p class="hero-desc">8年品质服务，10万+家庭信赖。专业团队、环保设备、无忧售后——<br class="desktop-only">让每一间屋子都住成理想的模样。</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">免费预约上门<i class="fas fa-arrow-right"></i></a>
+      <a href="#services" class="btn btn-outline">了解服务</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num" data-count="8">0</span><span class="stat-label">年行业经验</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="100000">0</span><span class="stat-label">+ 家庭信赖</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="98">0</span><span class="stat-label">% 满意率</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="500">0</span><span class="stat-label">+ 专业技师</span></div>
+    </div>
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">我们的服务</span>
+      <h2>一站式家政解决方案</h2>
+      <p>从日常保洁到深度养护，覆盖您家庭生活的每一个角落</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-broom"></i></div>
+        <h3>日常保洁</h3>
+        <p>全屋表面清洁、除尘、拖地、物品归整，2-4人快速完成</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 厨房深度去油</li>
+          <li><i class="fas fa-check"></i> 卫生间除菌</li>
+          <li><i class="fas fa-check"></i> 全屋吸尘除尘</li>
+        </ul>
+        <div class="service-price">¥99 <span>/小时起</span></div>
+      </div>
+      <div class="service-card featured">
+        <div class="service-badge">热门</div>
+        <div class="service-icon"><i class="fas fa-spray-can-sparkle"></i></div>
+        <h3>深度保洁</h3>
+        <p>针对装修后、换季、久置房源的全面深度清洁消毒服务</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 空调/油烟机拆洗</li>
+          <li><i class="fas fa-check"></i> 窗户+纱窗清洁</li>
+          <li><i class="fas fa-check"></i> 全屋雾化消毒</li>
+        </ul>
+        <div class="service-price">¥299 <span>/全屋起</span></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-soap"></i></div>
+        <h3>家电清洗</h3>
+        <p>专业设备高温蒸汽清洗，深层去除家电内部污垢细菌</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 空调/洗衣机</li>
+          <li><i class="fas fa-check"></i> 冰箱/热水器</li>
+          <li><i class="fas fa-check"></i> 油烟机/灶台</li>
+        </ul>
+        <div class="service-price">¥129 <span>/台起</span></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+        <h3>开荒保洁</h3>
+        <p>新居/二手房入住前的一次性深度清洁，包括全屋除甲醛</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 全屋精保洁</li>
+          <li><i class="fas fa-check"></i> 甲醛检测治理</li>
+          <li><i class="fas fa-check"></i> 玻璃+五金养护</li>
+        </ul>
+        <div class="service-price">¥6 <span>/㎡起</span></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-calendar-check"></i></div>
+        <h3>月卡/年卡</h3>
+        <p>定期上门保洁，省心省力，比单次预约优惠30%以上</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 每周定期上门</li>
+          <li><i class="fas fa-check"></i> 专属管家跟进</li>
+          <li><i class="fas fa-check"></i> 灵活调整时间</li>
+        </ul>
+        <div class="service-price">¥499 <span>/月起</span></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>除菌除螨</h3>
+        <p>医疗级紫外线+高温蒸汽消杀，呵护家人呼吸道健康</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 床垫深层除螨</li>
+          <li><i class="fas fa-check"></i> 沙发/地毯消杀</li>
+          <li><i class="fas fa-check"></i> 空气质量检测</li>
+        </ul>
+        <div class="service-price">¥199 <span>/间起</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image">
+        <div class="about-image-frame">
+          <img src="images/about-team.jpg" alt="洁家专业清洁团队" style="width:100%;height:100%;object-fit:cover;display:block">
+        </div>
+        <div class="about-experience">
+          <span class="exp-num">8+</span>
+          <span class="exp-text">年行业深耕</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">关于洁家</span>
+        <h2>每一份洁净背后，<br>都是对品质的偏执</h2>
+        <p>深圳市洁家家政服务有限公司成立于2018年，是本地领先的家政服务提供商。我们致力于用标准化流程、国际级设备和经过严格培训的专业团队，为深圳家庭提供值得信赖的清洁服务。</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <i class="fas fa-certificate"></i>
+            <div><strong>持证上岗</strong><span>所有技师经120小时培训+考核</span></div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-leaf"></i>
+            <div><strong>绿色环保</strong><span>采用德国进口环保清洁剂</span></div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-shield-halved"></i>
+            <div><strong>全程保险</strong><span>服务过程财产损坏全额赔付</span></div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-rotate-left"></i>
+            <div><strong>无忧售后</strong><span>不满意24小时内免费返工</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">服务流程</span>
+      <h2>简单四步，洁净到家</h2>
+      <p>从预约到完成，每一个环节我们都用心对待</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number">01</div>
+        <div class="step-icon"><i class="fas fa-phone"></i></div>
+        <h3>在线预约</h3>
+        <p>电话或在线预约，客服30分钟内确认上门时间</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <div class="step-icon"><i class="fas fa-clipboard-list"></i></div>
+        <h3>免费勘测</h3>
+        <p>专业顾问上门评估房屋情况，定制清洁方案</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number">03</div>
+        <div class="step-icon"><i class="fas fa-brush"></i></div>
+        <h3>专业服务</h3>
+        <p>携带专业设备和环保清洁剂，按标准化流程作业</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number">04</div>
+        <div class="step-icon"><i class="fas fa-face-smile"></i></div>
+        <h3>验收好评</h3>
+        <p>客户逐项验收，满意后付款，邀请评价反馈</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">客户评价</span>
+      <h2>听听他们怎么说</h2>
+      <p>十万家庭的选择，是我们最好的名片</p>
+    </div>
+    <div class="testimonials-slider">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"师傅非常专业，带了全套工具，厨房油烟机拆下来洗得跟新的一样。</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user"></i></div>
+          <div><strong>王女士</strong><span>南山区 · 深度保洁</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"第二次约了，上次做完妈妈特别满意。这次买了年卡，每周来一次，再也不用为打扫吵架了。</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user"></i></div>
+          <div><strong>李先生</strong><span>福田区 · 年卡会员</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"新房开荒选的洁家，三个师傅干了一整天，窗户擦得跟不存在一样。除甲醛也做了，检测达标才交房。</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user"></i></div>
+          <div><strong>张女士</strong><span>宝安区 · 开荒保洁</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">联系我们</span>
+        <h2>预约免费上门勘测</h2>
+        <p>留下您的联系方式，客服将在30分钟内与您联系，<br class="desktop-only">为您安排免费上门评估和报价。</p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <i class="fas fa-phone"></i>
+            <div><strong>服务热线</strong><span>400-888-6999</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-weixin"></i>
+            <div><strong>微信客服</strong><span>jieja_2024</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-clock"></i>
+            <div><strong>服务时间</strong><span>周一至周日 8:00-21:00</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-location-dot"></i>
+            <div><strong>公司地址</strong><span>深圳市南山区科技园C3栋</span></div>
+          </div>
+        </div>
+        <div class="contact-guarantee">
+          <i class="fas fa-shield-check"></i>
+          <span>预约即送价值98元除螨体验券</span>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">您的姓名 *</label>
+            <input type="text" id="name" required placeholder="例如：王女士">
+          </div>
+          <div class="form-group">
+            <label for="phone">手机号码 *</label>
+            <input type="tel" id="phone" required placeholder="138xxxx8888">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="address">服务地址</label>
+          <input type="text" id="address" placeholder="例如：南山区科技园XX小区">
+        </div>
+        <div class="form-group">
+          <label for="service">需要的服务</label>
+          <select id="service">
+            <option value="">请选择</option>
+            <option value="daily">日常保洁</option>
+            <option value="deep">深度保洁</option>
+            <option value="appliance">家电清洗</option>
+            <option value="movein">开荒保洁</option>
+            <option value="monthly">月卡/年卡</option>
+            <option value="mite">除菌除螨</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">备注信息（可选）</label>
+          <textarea id="message" rows="3" placeholder="房屋面积、特殊需求等"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">提交预约</button>
+        <p class="form-note">提交即表示您同意隐私政策，我们承诺不会泄露您的个人信息</p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-icon">✨</span><span class="logo-text">洁家</span></div>
+        <p>让每一间屋子都住成理想的模样。<br>深圳市洁家家政服务有限公司</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-weixin"></i></a>
+          <a href="#"><i class="fab fa-weibo"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>服务项目</h4>
+        <a href="#">日常保洁</a>
+        <a href="#">深度保洁</a>
+        <a href="#">家电清洗</a>
+        <a href="#">开荒保洁</a>
+        <a href="#">月卡/年卡</a>
+      </div>
+      <div class="footer-links">
+        <h4>关于我们</h4>
+        <a href="#">公司介绍</a>
+        <a href="#">加入我们</a>
+        <a href="#">服务条款</a>
+        <a href="#">隐私政策</a>
+      </div>
+      <div class="footer-links">
+        <h4>帮助中心</h4>
+        <a href="#">常见问题</a>
+        <a href="#">售后政策</a>
+        <a href="#">投诉建议</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 洁家家政. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
